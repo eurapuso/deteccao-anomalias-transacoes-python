@@ -13,6 +13,14 @@ Therefore, evaluation focused on the **fraud class (`1`)**, tracking:
 - **F1-score:** balance between Precision and Recall.
 - **ROC Curve & Precision-Recall Curve.**
 
+## 🧹 Data Preparation (Before Training)
+Logarithmic transformation on `Amount` using `np.log1p`, feature scaling with `StandardScaler`, and train/test splitting preserving the fraud ratio with `stratify`.
+
+## 🔄 Improvements Over the Expert's Baseline (Prof. Dr. Isadora Ferrão)
+- Trained and evaluated **Undersampling** (`RandomUnderSampler`) and **Oversampling** (`SMOTE`) in practice, strictly isolated to the training set to avoid data leakage;
+- Applied threshold tuning (`0.3`) by recalculating the actual predicted probabilities for both the **`Pipeline`** and **`XGBoost`**;
+- Ran **`GridSearchCV`** including `scale_pos_weight=10` and compared optimization using **`recall`** vs. **`f1`**.
+
 ## 📊 Experiment Comparison (Class `1` – Fraud)
 
 | Experiment / Model | Precision | Recall | F1-score | Key Takeaway |
