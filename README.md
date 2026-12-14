@@ -1,3 +1,5 @@
+🌎 [Read this documentation in English](README.en.md)
+
 # Detecção de Anomalias em Transações Bancárias com Python
 
 Projeto prático desenvolvido no **Bootcamp Bradesco – Agentes de IA do Zero à Prática (DIO)**, focado em construir e comparar um pipeline completo de Machine Learning para detecção de fraudes em transações financeiras com dados altamente desbalanceados.
