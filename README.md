@@ -15,7 +15,7 @@ Por isso, o foco da avaliação foi direcionado para a **classe de fraude**, aco
 
 | Experimento / Modelo | Precision | Recall | F1-score | Observação Principal |
 |---|---:|---:|---:|---|
-| Regressão Logística (baseline, `max_iter=2500`) | 0.85 | 0.69 | 0.76 | Ponto de referência linear |
+| Regressão Logística (baseline, `max_iter=2500`) | 0.85 | 0.69 | 0.76 | Ponto de referência linear. Aumentar max_iter não foi suficiente. |
 | Regressão Logística + Undersampling (`RandomUnderSampler`) | 0.06 | 0.88 | 0.11 | Alto recall, mas precisão inviável (muitos falsos alarmes) |
 | Regressão Logística + Oversampling (`SMOTE`) | 0.14 | 0.85 | 0.24 | Melhor que undersampling, mas ainda com muitos falsos positivos |
 | Pipeline (`StandardScaler` + Regressão Logística, limiar `0.5`) | 0.86 | 0.61 | 0.72 | Treino instantâneo e sem erro de convergência |
