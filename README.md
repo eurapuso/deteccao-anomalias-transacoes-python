@@ -13,10 +13,10 @@ Por isso, o foco da avaliação foi direcionado para a **classe de fraude**, aco
 - **F1-score:** equilíbrio entre Precision e Recall.
 - **Curva ROC e Curva Precision-Recall.**
 
-## Preparação dos dados (antes do treino): 
+## 🧹 Preparação dos dados (antes do treino): 
 Transformação logarítmica no Amount com np.log1p, padronização com StandardScaler e separação treino/teste mantendo a proporção de fraudes com stratify.
 
-## O que eu mudei em relação à Expert (professora dra. Isadora Ferrão):
+## 🔄 O que eu mudei em relação à Expert (professora dra. Isadora Ferrão):
 - Treinei e avaliei na prática o Undersampling (RandomUnderSampler) e o Oversampling (SMOTE) isolados apenas no treino;
 - Apliquei o ajuste de limiar (0.3) recalculando as probabilidades reais do Pipeline e também do XGBoost;
 - Rodei o GridSearchCV incluindo scale_pos_weight=10 e comparei otimização por recall vs. f1.
